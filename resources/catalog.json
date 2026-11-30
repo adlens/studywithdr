@@ -1112,6 +1112,199 @@
       "format": "PDF",
       "date_published": "2026-11-16",
       "cover_image": "/images/year9-angles-and-equations.png"
+    },
+    {
+      "slug": "university-maths-complex-numbers-focused-practice",
+      "title": "Complex Numbers: Focused Practice",
+      "subject": "maths",
+      "level": "university",
+      "label": "University Maths",
+      "topics": [
+        "Complex Numbers",
+        "Cartesian Form",
+        "Polar Form",
+        "Exponential Form",
+        "Principal Argument",
+        "De Moivre's Theorem",
+        "Powers and Quotients"
+      ],
+      "url": "https://payhip.com/b/YW79d",
+      "description": "Free four-page university complex-number practice PDF: three multi-part questions on forms, principal arguments, products, powers and quotients, with worked answers.",
+      "details": "4 pages · 3 multi-part questions · Worked answers",
+      "page": {
+        "title_tag": "Complex Numbers: Free University Practice & Worked Answers | Study with Dr",
+        "meta_description": "Free four-page university complex-number practice: Cartesian, polar and exponential forms, principal arguments and De Moivre's theorem, with worked answers.",
+        "h1": "Complex Numbers: Focused University Practice",
+        "subtitle": "Three multi-part questions with worked answers · Four-page PDF.",
+        "educational_level": "Introductory university mathematics",
+        "intro": [
+          "This focused set is for university mathematics and engineering learners revising complex-number forms and calculations. It uses j for the imaginary unit, with j² = -1; this is the same imaginary unit often written i.",
+          "Two practice pages contain three multi-part questions. Two answer pages explain the modulus and quadrant choices, principal-angle reductions, products, powers and a quotient."
+        ],
+        "covers": [
+          "Exact conversions between Cartesian, polar and exponential forms",
+          "Principal arguments in -π < θ ≤ π",
+          "Multiplying moduli and adding arguments",
+          "De Moivre's theorem for powers",
+          "Combining powers and division before reducing the final angle"
+        ],
+        "scope_note": "Prerequisites: basic complex arithmetic, radians, quadrants and exact trigonometric values. This is targeted practice, not a full complex-numbers course or an exam-board-specific paper. It does not cover roots of complex numbers or Argand loci. Marks are suggested teaching guidance.",
+        "key_ideas": [
+          {
+            "heading": "Find the quadrant as well as the reference angle",
+            "text": "For -√3 + j, the modulus is 2 and the point is in quadrant II, giving principal argument 5π/6. A reference angle alone does not determine the argument."
+          },
+          {
+            "heading": "Reduce the argument after combining the operations",
+            "text": "Products add arguments, division subtracts them, and an integer power multiplies the argument. Add or subtract multiples of 2π to place the final angle in the requested principal interval."
+          }
+        ],
+        "tuition_heading": "Need help with university complex numbers?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online university Maths tuition, including complex numbers and engineering mathematics. Build revision around your own module content and assessment dates.",
+        "tuition_cta": "Enquire about university Maths tuition",
+        "intro_heading": "Who this practice is for",
+        "covers_heading": "What the practice covers"
+      },
+      "status": "published",
+      "resource_type": "targeted-practice",
+      "format": "PDF",
+      "cover_image": "/images/university-maths-complex-numbers-focused-practice.png",
+      "date_published": "2026-11-30"
+    },
+    {
+      "slug": "university-maths-matrices-focused-practice",
+      "title": "Matrices: Focused Practice",
+      "subject": "maths",
+      "level": "university",
+      "label": "University Maths",
+      "topics": [
+        "Matrices",
+        "Linear Algebra",
+        "Matrix Powers",
+        "Inverse Matrices",
+        "Gaussian Elimination",
+        "Row Operations",
+        "Determinants",
+        "Parameter Systems",
+        "Homogeneous Systems",
+        "Non-Trivial Solutions"
+      ],
+      "url": "https://payhip.com/b/6iN5u",
+      "description": "Free six-page university matrix practice PDF: six questions on inverses, Gaussian elimination, determinants and parameter-dependent systems, with worked answers.",
+      "details": "6 pages · 6 questions · Worked answers",
+      "page": {
+        "title_tag": "Matrices: Free University Practice & Worked Answers | Study with Dr",
+        "meta_description": "Free six-page university matrix practice: inverses, Gaussian elimination, determinants, parameter systems and non-trivial solutions, with worked answers.",
+        "h1": "Matrices: Focused University Practice",
+        "subtitle": "Six questions with worked answers · Six-page PDF.",
+        "educational_level": "Introductory university linear algebra",
+        "intro": [
+          "This focused university Maths and engineering practice set connects matrix calculations with solving and classifying linear systems. It is designed for learners who have already encountered matrix multiplication, determinants and elimination.",
+          "Three practice pages contain six questions. Three worked-answer pages show matrix products, an inverse obtained from a power identity, labelled elimination steps, exceptional parameter cases and full solution families."
+        ],
+        "covers": [
+          "Matrix powers, verifying A³ = I and deducing an inverse",
+          "Solving AX = b using an inverse",
+          "Gaussian elimination, including a row swap",
+          "Factoring 3 × 3 coefficient determinants",
+          "Unique, inconsistent and infinitely many solutions",
+          "Parametric solution families and homogeneous non-trivial solutions"
+        ],
+        "scope_note": "Prerequisites: matrix multiplication, basic determinants and linear equations. A zero determinant requires further consistency checks; it does not alone distinguish no solution from infinitely many. This is a focused revision set, not a full linear algebra course or an official exam paper. Marks are suggested teaching guidance.",
+        "key_ideas": [
+          {
+            "heading": "Use the matrix identity to identify the inverse",
+            "text": "When A³ = I, both AA² and A²A equal I, so A⁻¹ = A². Multiply this inverse by the right-hand-side vector to solve AX = b."
+          },
+          {
+            "heading": "Investigate every exceptional parameter value",
+            "text": "For a square system, a non-zero coefficient determinant gives a unique solution. At a zero of the determinant, substitute the parameter value and check the equations for a contradiction or a free parameter."
+          },
+          {
+            "heading": "Distinguish trivial from non-trivial solutions",
+            "text": "A homogeneous square system always has the zero solution. Non-trivial solutions exist when its coefficient matrix is singular; give the full family and specify which parameter values exclude the zero vector."
+          }
+        ],
+        "tuition_heading": "Need support with university linear algebra?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online university Maths tuition, including matrices, linear systems and engineering mathematics. Revision can follow your module topics and assessment dates.",
+        "tuition_cta": "Enquire about university Maths tuition",
+        "intro_heading": "Who this practice is for",
+        "covers_heading": "What the practice covers"
+      },
+      "status": "published",
+      "resource_type": "targeted-practice",
+      "format": "PDF",
+      "cover_image": "/images/university-maths-matrices-focused-practice.png",
+      "date_published": "2026-11-30"
+    },
+    {
+      "slug": "aqa-gcse-particles-state-changes-practice",
+      "title": "Particles, State Changes and Internal Energy: Targeted Practice",
+      "subject": "physics",
+      "level": "gcse",
+      "exam_board": "aqa",
+      "label": "AQA GCSE Combined Science · Physics",
+      "topics": [
+        "Particle Model",
+        "States of Matter",
+        "State Changes",
+        "Condensation",
+        "Sublimation",
+        "Evaporation and Boiling",
+        "Conservation of Mass",
+        "Density",
+        "Internal Energy",
+        "Heating Curves",
+        "Combined Science"
+      ],
+      "url": "https://payhip.com/b/8vYqi",
+      "description": "Free four-page AQA Combined Science physics practice PDF on particles, state changes, density, internal energy and a heating curve, with worked answers.",
+      "details": "4 pages · 5 multi-part question groups · Worked answers",
+      "page": {
+        "title_tag": "AQA GCSE Particles & State Changes: Free Practice PDF | Study with Dr",
+        "meta_description": "Free four-page AQA Combined Science physics practice: particles, state changes, density, internal energy and heating curves, with worked answers.",
+        "h1": "Particles, State Changes and Internal Energy: Targeted Practice",
+        "subtitle": "AQA GCSE Combined Science physics · Four-page PDF with worked answers.",
+        "educational_level": "GCSE Combined Science physics",
+        "intro": [
+          "This targeted physics worksheet is labelled AQA Combined Science in the handout. It helps learners explain particle behaviour and state changes, calculate density, and distinguish temperature from internal energy.",
+          "Two practice pages contain five multi-part question groups, including a labelled heating curve. Two worked-answer pages give explanations, calculations and suggested marking points."
+        ],
+        "covers": [
+          "Particle arrangements and motion in solids and liquids",
+          "Why gases are easier to compress",
+          "Condensation, sublimation, evaporation and boiling",
+          "Conservation of mass in a sealed system",
+          "Density calculations using g/cm³",
+          "Temperature, average kinetic energy and total internal energy",
+          "Heating-curve plateaus and energy changes during boiling and condensation"
+        ],
+        "scope_note": "This is an independently produced, focused GCSE teaching resource, not an official AQA paper or mark scheme. No tier is claimed. It does not cover the entire particle-model topic or include specific heat capacity and latent-heat calculations. Suggested marks are teaching guidance.",
+        "key_ideas": [
+          {
+            "heading": "Keep the mass and use the gas volume",
+            "text": "The sealed sample retains its 30 g mass when it changes state. Using its gas volume, density = 30/1500 = 0.020 g/cm³. State changes alter particle spacing, not the total mass of the sealed sample."
+          },
+          {
+            "heading": "Separate temperature from total internal energy",
+            "text": "Samples of the same material at the same temperature have the same average particle kinetic energy. A larger sample can have more total internal energy because it contains more particles."
+          },
+          {
+            "heading": "Explain a plateau using particle energies",
+            "text": "During boiling at constant pressure, transferred energy increases particle potential energy while average kinetic energy and temperature stay constant. During condensation, energy leaves the substance and internal energy decreases."
+          }
+        ],
+        "tuition_heading": "Need help with GCSE particle-model questions?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Physics tuition, including GCSE Combined Science explanations, calculations and graph questions.",
+        "tuition_cta": "Enquire about GCSE Physics tuition",
+        "intro_heading": "Who this practice is for",
+        "covers_heading": "What the practice covers"
+      },
+      "status": "published",
+      "resource_type": "targeted-practice",
+      "format": "PDF",
+      "cover_image": "/images/aqa-gcse-particles-state-changes-practice.png",
+      "date_published": "2026-11-30"
     }
   ]
 }
