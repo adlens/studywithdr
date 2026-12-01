@@ -1437,6 +1437,193 @@
         "tuition_text": "Study with Dr offers personalised one-to-one online Maths tuition, including Higher-tier graphs, functions, algebra and exam preparation.",
         "tuition_cta": "Enquire about GCSE Maths tuition"
       }
+    },
+    {
+      "slug": "edexcel-further-maths-vector-lines",
+      "title": "Vector Lines in Three Dimensions",
+      "subject": "maths",
+      "level": "a-level",
+      "exam_board": "edexcel",
+      "label": "Edexcel A Level Further Maths",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Further Maths",
+        "Vectors",
+        "Vector Lines",
+        "Parametric Equations",
+        "Cartesian Equations",
+        "Scalar Product",
+        "Skew Lines",
+        "Angles Between Lines",
+        "Shortest Distance"
+      ],
+      "description": "Free 14-page Edexcel A Level Further Maths vector-lines handout with nine teaching sections, worked examples, exercises and five pages of solutions.",
+      "details": "14 pages · 9 exercise sets · Worked solutions",
+      "url": "https://payhip.com/b/2HW5t",
+      "page": {
+        "h1": "Edexcel A Level Further Maths: Vector Lines",
+        "title_tag": "Edexcel Further Maths Vector Lines: Free Notes & Solutions | Study with Dr",
+        "meta_description": "Free 14-page Edexcel A Level Further Maths vector-lines notes: equations, intersections, scalar products, angles and shortest distances, with worked solutions.",
+        "subtitle": "14-page PDF · Nine teaching and exercise sections · Five solution pages.",
+        "educational_level": "A Level Further Mathematics",
+        "intro": [
+          "This handout develops vector-line methods in three dimensions for Edexcel A Level Further Maths learners.",
+          "Nine sections pair explanations, diagrams and worked examples with class exercises. Five solution pages show methods and suggested marking points."
+        ],
+        "covers": [
+          "Vector, parametric and Cartesian forms of a line",
+          "Parallel, coincident, intersecting and skew lines",
+          "Scalar products and perpendicular directions",
+          "Angles between vectors and smaller angles between lines",
+          "Point-to-line and parallel-line distances",
+          "The common perpendicular and shortest distance between skew lines"
+        ],
+        "scope_note": "Prerequisites: vector components, magnitudes and simultaneous equations. Use non-zero direction vectors and check every component when testing an intersection. Marks are classroom guidance.",
+        "key_ideas": [
+          {
+            "heading": "Check the third component",
+            "text": "Candidate parameters from two independent coordinate equations must also satisfy the third. Non-parallel lines that do not meet in three dimensions are skew."
+          },
+          {
+            "heading": "Allow both nearest points to vary for skew lines",
+            "text": "Write a general point on each line and make the connecting vector perpendicular to both direction vectors. Solve for both parameters before calculating its magnitude."
+          }
+        ],
+        "tuition_heading": "Need support with Further Maths vectors?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Maths and Further Maths tuition, including vector lines, intersections, angles and distances.",
+        "intro_heading": "Who this resource is for",
+        "covers_heading": "What the resource covers",
+        "tuition_cta": "Enquire about tuition"
+      },
+      "status": "published",
+      "format": "PDF",
+      "date_published": "2026-12-01",
+      "cover_image": "/images/edexcel-further-maths-vector-lines.png"
+    },
+    {
+      "slug": "edexcel-further-maths-vector-planes",
+      "title": "Vector Planes in Three Dimensions",
+      "subject": "maths",
+      "level": "a-level",
+      "exam_board": "edexcel",
+      "label": "Edexcel A Level Further Maths",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Further Maths",
+        "Vectors",
+        "Planes",
+        "Normal Vectors",
+        "Cartesian Plane Equations",
+        "Line-Plane Intersections",
+        "Angles Between Planes",
+        "Three Planes",
+        "Consistency",
+        "Perpendicular Distance"
+      ],
+      "description": "Free 17-page Edexcel A Level Further Maths vector-planes handout with eleven teaching sections, examples, exercises and six pages of worked solutions.",
+      "details": "17 pages · 11 exercise sets · Worked solutions",
+      "url": "https://payhip.com/b/J6Oiu",
+      "page": {
+        "h1": "Edexcel A Level Further Maths: Vector Planes",
+        "title_tag": "Edexcel Further Maths Vector Planes: Free Notes & Solutions | Study with Dr",
+        "meta_description": "Free 17-page Edexcel A Level Further Maths planes notes: normals, intersections, angles, three-plane consistency and distances, with worked solutions.",
+        "subtitle": "17-page PDF · Eleven teaching and exercise sections · Six solution pages.",
+        "educational_level": "A Level Further Mathematics",
+        "intro": [
+          "This handout develops vector and Cartesian descriptions of planes, then connects normals with intersections, angles and perpendicular distances.",
+          "Eleven teaching sections contain concepts, diagrams, examples and class exercises. Six solution pages explain methods and marking points. The Vector Lines resource is a useful starting point."
+        ],
+        "covers": [
+          "A point and two independent plane directions",
+          "Normals and Cartesian plane equations",
+          "Line-plane relationships and intersections",
+          "Line-plane angles and angles between planes",
+          "The line of intersection of two planes",
+          "Three-plane configurations, determinants and consistency",
+          "Point-plane, line-plane and plane-plane distances"
+        ],
+        "scope_note": "Prerequisites: vector components, scalar products, simultaneous equations and basic determinants. A zero determinant requires a separate consistency check; positive minimum line-plane or plane-plane distances require a parallel, separate arrangement. Marks are classroom guidance.",
+        "key_ideas": [
+          {
+            "heading": "Choose sine or cosine from the geometry",
+            "text": "Use the absolute scalar product of a line direction and a plane normal with sine for the smaller line-plane angle. Use the two normals with cosine for the smaller angle between planes."
+          },
+          {
+            "heading": "Match the normals before subtracting constants",
+            "text": "For parallel planes, write both equations with exactly the same normal n. Their perpendicular distance is the absolute difference of the constants divided by |n|."
+          }
+        ],
+        "tuition_heading": "Need support with Further Maths planes?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Maths and Further Maths tuition, including plane equations, intersections, angles and distances.",
+        "intro_heading": "Who this resource is for",
+        "covers_heading": "What the resource covers",
+        "tuition_cta": "Enquire about tuition"
+      },
+      "status": "published",
+      "format": "PDF",
+      "date_published": "2026-12-01",
+      "cover_image": "/images/edexcel-further-maths-vector-planes.png"
+    },
+    {
+      "slug": "gcse-series-parallel-calculation-practice",
+      "title": "Series & Parallel Circuit Calculations",
+      "subject": "physics",
+      "level": "gcse",
+      "label": "GCSE Physics",
+      "resource_type": "targeted-practice",
+      "topics": [
+        "Electricity",
+        "Series Circuits",
+        "Parallel Circuits",
+        "Ohm's Law",
+        "Current",
+        "Potential Difference",
+        "Resistance",
+        "Combined Resistance",
+        "Circuit Calculations"
+      ],
+      "description": "Free three-page GCSE Physics worksheet: four series and parallel circuit-table questions, with diagrams, calculations and complete worked answers.",
+      "details": "3 pages · 4 questions · Worked answers",
+      "url": "https://payhip.com/b/5vQAc",
+      "page": {
+        "h1": "Series & Parallel Circuit Calculations: Targeted Practice",
+        "title_tag": "GCSE Series & Parallel Circuit Calculations: Free Practice | Study with Dr",
+        "meta_description": "Free three-page GCSE Physics circuit-calculation practice: current, voltage, resistance and V = IR in series and parallel, with complete answers.",
+        "subtitle": "Three-page PDF · Four circuit-table questions · Complete worked answers.",
+        "educational_level": "GCSE Physics",
+        "intro": [
+          "This short worksheet is for GCSE Physics learners who know the basic series and parallel rules and want practice using them in calculations.",
+          "Two practice pages contain four circuit diagrams and tables of current, voltage and resistance. The final page supplies completed tables, calculations and checks. This is a focused companion to the longer circuit notes."
+        ],
+        "covers": [
+          "Using V = IR for a whole circuit and individual resistors",
+          "The same current and shared supply voltage in series",
+          "Common branch voltage and additive currents in parallel",
+          "Combined resistance and supply current",
+          "Working back from a known branch",
+          "Comparing the same supply and resistors in series and parallel"
+        ],
+        "scope_note": "Prerequisites: V = IR and the basic current and voltage rules. This is a focused calculation worksheet, not a complete electricity course; no exam board or tier is claimed.",
+        "key_ideas": [
+          {
+            "heading": "Use whole-circuit quantities together",
+            "text": "In the whole-circuit row, combine supply voltage, total current and combined resistance. Do not pair total current with the resistance of just one branch."
+          },
+          {
+            "heading": "Check the arrangement before calculating",
+            "text": "Series resistor currents are equal and their voltages add to the supply. Parallel branches have the supply voltage, and their currents add to the total current."
+          }
+        ],
+        "tuition_heading": "Need help with GCSE circuit calculations?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Physics tuition, including electricity, circuit rules and calculations.",
+        "intro_heading": "Who this resource is for",
+        "covers_heading": "What the resource covers",
+        "tuition_cta": "Enquire about tuition"
+      },
+      "status": "published",
+      "format": "PDF",
+      "date_published": "2026-12-01",
+      "cover_image": "/images/gcse-series-parallel-calculation-practice.png"
     }
   ]
 }
