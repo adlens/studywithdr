@@ -2323,6 +2323,12 @@ h1 {
     margin-bottom: 6px;
 }
 
+.contact-form .contact-hint {
+    margin: 0 0 6px;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+}
+
 .contact-optional {
     font-weight: 400;
     opacity: 0.75;

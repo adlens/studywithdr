@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://studywithdr.co.uk/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://studywithdr.co.uk/guides/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -209,6 +209,12 @@
   <url>
     <loc>https://studywithdr.co.uk/guides/a-level-resits-manchester.html</loc>
     <lastmod>2026-07-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studywithdr.co.uk/guides/january-exam-revision.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
