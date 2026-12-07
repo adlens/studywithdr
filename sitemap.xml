@@ -169,6 +169,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/gcse-higher-ratio</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- generated:resource-pages:end -->
   <url>
     <loc>https://studywithdr.co.uk/student-projects.html</loc>

@@ -1624,6 +1624,71 @@
       "format": "PDF",
       "date_published": "2026-12-01",
       "cover_image": "/images/gcse-series-parallel-calculation-practice.png"
+    },
+    {
+      "slug": "gcse-higher-ratio",
+      "status": "published",
+      "title": "Ratio: GCSE Higher Maths",
+      "subject": "maths",
+      "level": "gcse",
+      "label": "GCSE Maths · Higher",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Ratio",
+        "Simplifying Ratios",
+        "Sharing in a Ratio",
+        "Fractions and Percentages",
+        "Reverse Ratio",
+        "Changing Ratios",
+        "Combining Ratios",
+        "Map Scales"
+      ],
+      "description": "Free 10-page GCSE Higher ratio handout with worked examples, seven exercise sets, 34 subquestions and three pages of solutions.",
+      "details": "10 pages · 7 exercise sets · Solutions",
+      "format": "PDF",
+      "url": "https://payhip.com/b/aDiFA",
+      "cover_image": "/images/gcse-higher-ratio.png",
+      "date_published": "2026-12-07",
+      "page": {
+        "title_tag": "GCSE Higher Ratio: Free Notes, Practice & Solutions | Study with Dr",
+        "meta_description": "Free 10-page GCSE Higher ratio PDF: simplifying, sharing, reverse and changing ratios, combining ratios and map scales, with examples and solutions.",
+        "h1": "Ratio: GCSE Higher Maths",
+        "subtitle": "10-page PDF · Seven exercise sets · 34 subquestions · Three pages of solutions.",
+        "educational_level": "GCSE Higher mathematics",
+        "intro_heading": "Who this handout is for",
+        "intro": [
+          "This GCSE Higher Maths handout develops ratio skills from simplifying and sharing to changing and combining ratios. It supports lessons, revision and independent practice without claiming alignment to one exam board.",
+          "Seven teaching and practice pages include learning goals, explanations and worked examples. Three solution pages cover all seven exercise sets, with more detailed working for the reverse, changing and combining ratio problems."
+        ],
+        "covers_heading": "What the handout covers",
+        "covers": [
+          "Simplifying ratios with decimals and matching units",
+          "Sharing amounts in two-part and three-part ratios",
+          "Converting between ratios, fractions and percentages",
+          "Reverse ratio problems using a total, a difference or one known amount",
+          "Changing ratios when quantities are added or transferred",
+          "Combining linked ratios using a shared quantity",
+          "Mixed questions involving map scales, recipes and counters"
+        ],
+        "scope_note": "Prerequisites: arithmetic, fractions, percentages and basic linear equations. This is a focused ratio handout, not a complete proportion course. The marks shown are suggested teaching marks.",
+        "key_ideas": [
+          {
+            "heading": "Identify what one part represents",
+            "text": "When a total is given, add the ratio parts. When a difference is given, subtract them. Divide the known amount by the matching number of parts."
+          },
+          {
+            "heading": "Track both quantities after a transfer",
+            "text": "If one person gives money to another, subtract it from the giver and add it to the receiver before using the new ratio. The combined total stays unchanged."
+          },
+          {
+            "heading": "Match the shared quantity before combining ratios",
+            "text": "For A:B = 2:3 and B:C = 4:5, write the ratios as 8:12 and 12:15, giving A:B:C = 8:12:15."
+          }
+        ],
+        "tuition_heading": "Need support with GCSE Higher Maths?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Maths tuition, including ratio, algebra and Higher-tier problem solving.",
+        "tuition_cta": "Enquire about GCSE Maths tuition"
+      }
     }
   ]
 }
