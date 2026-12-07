@@ -1689,6 +1689,130 @@
         "tuition_text": "Study with Dr offers personalised one-to-one online Maths tuition, including ratio, algebra and Higher-tier problem solving.",
         "tuition_cta": "Enquire about GCSE Maths tuition"
       }
+    },
+    {
+      "slug": "university-maths-complex-numbers-review",
+      "status": "published",
+      "title": "Complex Numbers: Review and Extensions",
+      "subject": "maths",
+      "level": "university",
+      "label": "University Maths · Complex Numbers",
+      "resource_type": "targeted-practice",
+      "topics": [
+        "Complex Numbers",
+        "Cartesian Form",
+        "Conjugates",
+        "Polar Form",
+        "Argand Diagrams",
+        "De Moivre’s Theorem",
+        "Complex Roots",
+        "Trigonometric Identities",
+        "Integration"
+      ],
+      "description": "A 15-page university complex-number review with 15 questions, core explanations, trigonometric and integration extensions, and five pages of worked answers.",
+      "details": "15 pages · 15 questions · Worked answers",
+      "format": "PDF",
+      "url": "https://payhip.com/b/OX9MC",
+      "cover_image": "/images/university-maths-complex-numbers-review.png",
+      "date_published": "2026-12-07",
+      "page": {
+        "title_tag": "Complex Numbers: Review and Extensions: Free Practice & Worked Answers | Study with Dr",
+        "meta_description": "Free 15-page university maths PDF: 15 questions, core explanations, trigonometric and integration extensions, and five pages of worked answers.",
+        "h1": "Complex Numbers: Review and Extensions",
+        "subtitle": "15-page PDF · 15 numbered questions · 5 pages of worked answers.",
+        "educational_level": "Introductory university mathematics",
+        "intro_heading": "Who this practice is for",
+        "intro": [
+          "A 15-page university complex-number review with 15 questions, core explanations, trigonometric and integration extensions, and five pages of worked answers.",
+          "10 teaching and practice pages are followed by 5 pages of worked answers. Attempt the questions first, then use the solutions to identify methods that need further practice."
+        ],
+        "covers_heading": "What the practice covers",
+        "covers": [
+          "Cartesian arithmetic, conjugates and complex division",
+          "Modulus, argument, polar form and Argand diagrams",
+          "De Moivre’s theorem, integer powers and all nth roots",
+          "Proofs involving conjugates and a mixed complex-number problem",
+          "Multiple-angle identities, power reduction and an exact definite integral"
+        ],
+        "scope_note": "Uses engineering notation j, where j² = -1. Algebra and trigonometry are prerequisites; the final extension also uses integration. The suggested lesson time in the PDF is a flexible teaching guide.",
+        "key_ideas": [
+          {
+            "heading": "Distinguish powers from roots",
+            "text": "For an integer power, raise the modulus and multiply the argument. For all nth roots of a nonzero number, take the nth root of the modulus and use all n equally spaced arguments."
+          },
+          {
+            "heading": "Choose the correct quadrant",
+            "text": "Use the signs of the real and imaginary parts before choosing an argument. The argument is undefined for zero."
+          }
+        ],
+        "tuition_heading": "Preparing for university maths assessments?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online university Maths tuition. Build a revision plan around your modules and confirmed exam dates, with targeted practice in calculus and other core topics.",
+        "tuition_cta": "Enquire about university Maths tuition"
+      }
+    },
+    {
+      "slug": "university-maths-differentiation-refresher",
+      "status": "published",
+      "title": "Differentiation Refresher",
+      "subject": "maths",
+      "level": "university",
+      "label": "University Maths · Foundations",
+      "resource_type": "targeted-practice",
+      "topics": [
+        "Differentiation",
+        "Calculus",
+        "Power Rule",
+        "Product Rule",
+        "Quotient Rule",
+        "Chain Rule",
+        "Tangents",
+        "Stationary Points",
+        "Foundations"
+      ],
+      "description": "A 12-page differentiation refresher with 18 questions on core derivatives, product, quotient and chain rules, tangents and stationary points, with worked answers.",
+      "details": "12 pages · 18 questions · Worked answers",
+      "format": "PDF",
+      "url": "https://payhip.com/b/wvKWg",
+      "cover_image": "/images/university-maths-differentiation-refresher.png",
+      "date_published": "2026-12-07",
+      "page": {
+        "title_tag": "Differentiation Refresher: Free Practice & Worked Answers | Study with Dr",
+        "meta_description": "Free 12-page university maths PDF: 18 questions on core derivatives, product, quotient and chain rules, tangents and stationary points, with worked answers.",
+        "h1": "Differentiation Refresher",
+        "subtitle": "12-page PDF · 18 numbered questions · 4 pages of worked answers.",
+        "educational_level": "University mathematics foundations",
+        "intro_heading": "Who this practice is for",
+        "intro": [
+          "A 12-page differentiation refresher with 18 questions on core derivatives, product, quotient and chain rules, tangents and stationary points, with worked answers.",
+          "8 teaching and practice pages are followed by 4 pages of worked answers. Attempt the questions first, then use the solutions to identify methods that need further practice."
+        ],
+        "covers_heading": "What the practice covers",
+        "covers": [
+          "Power rule with polynomial, negative and fractional powers",
+          "Exponential, logarithmic and trigonometric derivatives",
+          "Product, quotient and chain rules",
+          "Combining rules in mixed questions",
+          "Tangent equations and stationary-point classification"
+        ],
+        "scope_note": "Designed to rebuild university calculus foundations. Prerequisites are algebra, functions and trigonometry. Includes a stationary-points extension; the suggested 60-minute lesson time is flexible, not a validated test duration.",
+        "key_ideas": [
+          {
+            "heading": "Identify the overall structure first",
+            "text": "Use the product rule for multiplied functions, the quotient rule for a quotient, and the chain rule for a function inside another function. Some questions need more than one rule."
+          },
+          {
+            "heading": "Keep domains and angle units in view",
+            "text": "Use radians for the standard trigonometric derivatives. Real logarithms require positive arguments, and denominators must be nonzero."
+          },
+          {
+            "heading": "Use the derivative to find a tangent",
+            "text": "At x = a, use gradient f′(a) and point (a, f(a)). Apply the second-derivative test at a stationary point; if f″(a) = 0, the test alone is inconclusive."
+          }
+        ],
+        "tuition_heading": "Preparing for university maths assessments?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online university Maths tuition. Build a revision plan around your modules and confirmed exam dates, with targeted practice in calculus and other core topics.",
+        "tuition_cta": "Enquire about university Maths tuition"
+      }
     }
   ]
 }
