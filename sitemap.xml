@@ -187,6 +187,36 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/university-maths-second-order-linear-odes</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/university-maths-integration-foundations</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/edexcel-igcse-physics-movement-position</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/edexcel-ias-chemistry-electrons-ions</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/gcse-physics-series-parallel-mains</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- generated:resource-pages:end -->
   <url>
     <loc>https://studywithdr.co.uk/student-projects.html</loc>
