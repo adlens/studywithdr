@@ -2125,6 +2125,70 @@
         "tuition_text": "Study with Dr offers personalised one-to-one online tuition, with explanations and targeted practice around your course and learning priorities.",
         "tuition_cta": "Enquire about tuition"
       }
+    },
+    {
+      "slug": "edexcel-gcse-higher-sine-cosine-triangle-area",
+      "status": "published",
+      "title": "Sine Rule, Cosine Rule and Triangle Area",
+      "subject": "maths",
+      "level": "gcse",
+      "exam_board": "edexcel",
+      "label": "Edexcel GCSE Maths · Higher",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Trigonometry",
+        "Sine Rule",
+        "Cosine Rule",
+        "Triangle Area",
+        "Ambiguous Case",
+        "Non-right-angled Triangles",
+        "Choosing a Method"
+      ],
+      "description": "Free 10-page Edexcel GCSE Higher trigonometry handout with eight exercise sets on the sine rule, cosine rule, ambiguous case and triangle area, with worked solutions.",
+      "details": "10 pages · 8 exercise sets · Worked solutions",
+      "format": "PDF",
+      "url": "https://payhip.com/b/a1tNd",
+      "cover_image": "/images/edexcel-gcse-higher-sine-cosine-triangle-area.png",
+      "date_published": "2026-12-08",
+      "page": {
+        "title_tag": "GCSE Higher Sine Rule, Cosine Rule & Triangle Area: Free PDF | Study with Dr",
+        "meta_description": "Free Edexcel GCSE Higher trigonometry PDF: sine rule, cosine rule, ambiguous case and triangle area. Ten pages with diagrams, eight exercise sets and solutions.",
+        "h1": "Sine Rule, Cosine Rule and Triangle Area",
+        "subtitle": "Edexcel GCSE Higher Maths · 10-page PDF · Eight exercise sets · Two solution pages.",
+        "educational_level": "Edexcel GCSE Higher mathematics",
+        "intro_heading": "Who this handout is for",
+        "intro": [
+          "This handout supports Edexcel GCSE Higher students learning to calculate sides, angles and areas in non-right-angled triangles. It explains how to match angles to opposite sides, select the right rule and combine methods.",
+          "Eight teaching sections include labelled diagrams, methods and exercises. Two solution pages provide calculations and suggested marking points. Try each question before checking the solution."
+        ],
+        "covers_heading": "What the handout covers",
+        "covers": [
+          "Sine rule for finding a side or an angle",
+          "The ambiguous case and checking both possible triangles",
+          "Cosine rule for sides and angles",
+          "Triangle area using two sides and their included angle",
+          "Converting units before area calculations",
+          "Choosing the most direct rule and combining rules in a multi-step question"
+        ],
+        "scope_note": "Prerequisites: basic trigonometry, algebra, triangle angles and calculator use in degree mode. Focuses on the listed triangle methods, not the complete GCSE trigonometry topic. Marks are suggested teaching marks.",
+        "key_ideas": [
+          {
+            "heading": "Match angles to their opposite sides",
+            "text": "In the sine rule, each fraction pairs a side with the sine of its opposite angle. Keep the pairings consistent when rearranging."
+          },
+          {
+            "heading": "Check the second possible angle",
+            "text": "If inverse sine gives an acute angle α, also consider 180° - α. Keep it only if the resulting triangle has positive angles and fits the given information."
+          },
+          {
+            "heading": "Use the included angle for area",
+            "text": "For area = ½ab sin C, C must be the angle between sides a and b. Convert lengths to matching units and retain calculator precision until the final answer."
+          }
+        ],
+        "tuition_heading": "Need support with GCSE Higher trigonometry?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Maths tuition, including trigonometry, algebra and multi-step problem solving.",
+        "tuition_cta": "Enquire about GCSE Maths tuition"
+      }
     }
   ]
 }
