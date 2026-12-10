@@ -2189,6 +2189,272 @@
         "tuition_text": "Study with Dr offers personalised one-to-one online Maths tuition, including trigonometry, algebra and multi-step problem solving.",
         "tuition_cta": "Enquire about GCSE Maths tuition"
       }
+    },
+    {
+      "slug": "gcse-physics-sound-ultrasound",
+      "title": "Sound and Ultrasound",
+      "subject": "physics",
+      "level": "gcse",
+      "label": "GCSE Physics",
+      "topics": [
+        "Sound Waves",
+        "Longitudinal Waves",
+        "Pitch and Loudness",
+        "Wave Equation",
+        "Measuring Sound Speed",
+        "Echoes",
+        "Ultrasound",
+        "Non-destructive Testing",
+        "Sonar"
+      ],
+      "status": "published",
+      "resource_type": "revision-notes",
+      "description": "Free 16-page GCSE Physics handout with 12 exercise sets, worked examples and 4 pages of solutions and marking points.",
+      "details": "16 pages · 12 exercise sets · Worked solutions",
+      "format": "PDF",
+      "cover_image": "/images/gcse-physics-sound-ultrasound.png",
+      "date_published": "2026-12-10",
+      "page": {
+        "title_tag": "GCSE Physics Sound and Ultrasound: Free PDF | Study with Dr",
+        "meta_description": "Free 16-page GCSE Physics handout with 12 exercise sets, worked examples and 4 pages of solutions and marking points.",
+        "h1": "Sound and Ultrasound",
+        "subtitle": "GCSE Physics · 16-page PDF · 12 exercise sets · Solutions included.",
+        "educational_level": "GCSE Physics",
+        "intro_heading": "Who this handout is for",
+        "intro": [
+          "For GCSE Physics students revising the listed sound and ultrasound topics. Exam-board coverage varies; this is a focused handout rather than a complete specification checklist.",
+          "The PDF includes worked examples, 12 exercise sets and 4 solution pages. Attempt the questions before checking the answers."
+        ],
+        "covers_heading": "What the handout covers",
+        "covers": [
+          "Vibrating sources, compressions and rarefactions",
+          "Frequency, amplitude, pitch, loudness and sound traces",
+          "Wave speed, wavelength and unit conversions",
+          "Outdoor timing, two microphones, oscilloscopes and measurement uncertainty",
+          "Echoes, human hearing and ultrasound",
+          "Medical imaging, crack detection and sonar with round-trip calculations"
+        ],
+        "scope_note": "For GCSE Physics students revising the listed sound and ultrasound topics. Exam-board coverage varies; this is a focused handout rather than a complete specification checklist. Marks are suggested teaching marks.",
+        "key_ideas": [
+          {
+            "heading": "Identify the travelled path",
+            "text": "Use d = vt for a one-way path and d = vt/2 for a pulse that travels to a reflector and returns."
+          },
+          {
+            "heading": "Keep frequency and speed separate",
+            "text": "In an unchanged medium, increasing frequency shortens wavelength without increasing sound speed."
+          },
+          {
+            "heading": "Convert the time base first",
+            "text": "Convert milliseconds and microseconds to seconds before substituting into speed or echo equations."
+          }
+        ],
+        "tuition_heading": "Need support with GCSE Physics?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Physics tuition, with explanations and practice adapted to the student.",
+        "tuition_cta": "Enquire about tuition"
+      },
+      "url": "https://payhip.com/b/knLTV"
+    },
+    {
+      "slug": "ial-p4-differential-equations",
+      "title": "Differential Equations",
+      "subject": "maths",
+      "level": "ial",
+      "label": "Edexcel IAL P4",
+      "topics": [
+        "Differential Equations",
+        "General and Particular Solutions",
+        "Initial Conditions",
+        "Separation of Variables",
+        "Equilibrium Solutions",
+        "Connected Rates",
+        "Exponential Models",
+        "Model Validity"
+      ],
+      "status": "published",
+      "resource_type": "revision-notes",
+      "description": "Free 12-page Edexcel IAL P4 handout with 9 exercise sets, worked examples and 3 pages of solutions and marking points.",
+      "details": "12 pages · 9 exercise sets · Worked solutions",
+      "format": "PDF",
+      "cover_image": "/images/ial-p4-differential-equations.png",
+      "date_published": "2026-12-10",
+      "exam_board": "edexcel-intl",
+      "paper": "Pure Mathematics 4 (P4)",
+      "page": {
+        "title_tag": "Edexcel IAL P4 Differential Equations: Free PDF | Study with Dr",
+        "meta_description": "Free 12-page Edexcel IAL P4 handout with 9 exercise sets, worked examples and 3 pages of solutions and marking points.",
+        "h1": "Differential Equations",
+        "subtitle": "Edexcel IAL P4 · 12-page PDF · 9 exercise sets · Solutions included.",
+        "educational_level": "Edexcel IAL P4",
+        "intro_heading": "Who this handout is for",
+        "intro": [
+          "Edexcel International A Level Pure Mathematics 4 revision. Assumes integration, logarithms, exponentials and the chain rule. This focused handout does not replace the full P4 course.",
+          "The PDF includes worked examples, 9 exercise sets and 3 solution pages. Attempt the questions before checking the answers."
+        ],
+        "covers_heading": "What the handout covers",
+        "covers": [
+          "Order, general solutions and constants of integration",
+          "Particular solutions and initial conditions",
+          "Motion models requiring two integrations",
+          "Separation of variables, logarithms and choosing a solution branch",
+          "Equilibrium solutions that division can exclude",
+          "Formulating growth, decay and connected-rate models",
+          "Cooling models and physically valid time intervals"
+        ],
+        "scope_note": "Edexcel International A Level Pure Mathematics 4 revision. Assumes integration, logarithms, exponentials and the chain rule. This focused handout does not replace the full P4 course. Marks are suggested teaching marks.",
+        "key_ideas": [
+          {
+            "heading": "Use the initial condition",
+            "text": "After integration, substitute the given point or starting value to determine the constant and select the correct solution branch."
+          },
+          {
+            "heading": "Check constant solutions",
+            "text": "Dividing by a function of y can exclude its zeroes. Substitute possible equilibrium solutions into the original differential equation."
+          },
+          {
+            "heading": "Respect the model interval",
+            "text": "An algebraic expression can continue after its physical model stops being valid. Check positivity, branches and emptying times."
+          }
+        ],
+        "tuition_heading": "Need support with Edexcel IAL P4?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Maths tuition, with explanations and practice adapted to the student.",
+        "tuition_cta": "Enquire about tuition"
+      },
+      "url": "https://payhip.com/b/u5JBq"
+    },
+    {
+      "slug": "aqa-gcse-electrical-energy-transfers",
+      "title": "Electrical Energy Transfers",
+      "subject": "physics",
+      "level": "gcse",
+      "label": "AQA GCSE Physics",
+      "topics": [
+        "Electrical Power",
+        "Potential Difference",
+        "Current",
+        "Resistance",
+        "Energy Transfers",
+        "Kilowatt-hours",
+        "National Grid",
+        "Transformers",
+        "Transmission Losses"
+      ],
+      "status": "published",
+      "resource_type": "revision-notes",
+      "description": "Free 9-page AQA GCSE Physics handout with 7 exercise sets, worked examples and 2 pages of solutions and marking points.",
+      "details": "9 pages · 7 exercise sets · Worked solutions",
+      "format": "PDF",
+      "cover_image": "/images/aqa-gcse-electrical-energy-transfers.png",
+      "date_published": "2026-12-10",
+      "exam_board": "aqa",
+      "page": {
+        "title_tag": "AQA GCSE Physics Electrical Energy Transfers: Free PDF | Study with Dr",
+        "meta_description": "Free 9-page AQA GCSE Physics handout with 7 exercise sets, worked examples and 2 pages of solutions and marking points.",
+        "h1": "Electrical Energy Transfers",
+        "subtitle": "AQA GCSE Physics · 9-page PDF · 7 exercise sets · Solutions included.",
+        "educational_level": "AQA GCSE Physics",
+        "intro_heading": "Who this handout is for",
+        "intro": [
+          "Focused AQA GCSE Physics revision on electrical power, energy transfers and transmission. Prerequisites include current, potential difference, resistance and basic equation rearrangement. The sample electricity tariff is a calculation example.",
+          "The PDF includes worked examples, 7 exercise sets and 2 solution pages. Attempt the questions before checking the answers."
+        ],
+        "covers_heading": "What the handout covers",
+        "covers": [
+          "Power as energy transferred each second: P = VI",
+          "Choosing P = I²R or P = V²/R and checking constant-resistance assumptions",
+          "Energy stores and electrical transfer pathways in appliances",
+          "Calculating energy using E = Pt, E = QV and Q = It",
+          "Power ratings, kilowatt-hours and illustrative running costs",
+          "Step-up and step-down transformers in the National Grid",
+          "High-voltage transmission and cable heating losses"
+        ],
+        "scope_note": "Focused AQA GCSE Physics revision on electrical power, energy transfers and transmission. Prerequisites include current, potential difference, resistance and basic equation rearrangement. The sample electricity tariff is a calculation example. Marks are suggested teaching marks.",
+        "key_ideas": [
+          {
+            "heading": "Choose a useful power equation",
+            "text": "Match the equation to the known quantities. Doubling voltage gives four times the power only when resistance stays constant."
+          },
+          {
+            "heading": "Match units to the energy calculation",
+            "text": "Use watts and seconds for joules, or kilowatts and hours for kilowatt-hours."
+          },
+          {
+            "heading": "Explain reduced transmission losses",
+            "text": "At the same transmitted power, a higher voltage means a lower current. Cable heating follows I²R, so halving current quarters the loss."
+          }
+        ],
+        "tuition_heading": "Need support with AQA GCSE Physics?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Physics tuition, with explanations and practice adapted to the student.",
+        "tuition_cta": "Enquire about tuition"
+      },
+      "url": "https://payhip.com/b/WBSK7"
+    },
+    {
+      "slug": "gcse-physics-electromagnetic-spectrum",
+      "title": "Electromagnetic Spectrum",
+      "subject": "physics",
+      "level": "gcse",
+      "label": "GCSE Physics",
+      "topics": [
+        "Electromagnetic Spectrum",
+        "Wave Equation",
+        "Uses and Hazards",
+        "Satellite Communication",
+        "Diffraction",
+        "Optical Fibres",
+        "Total Internal Reflection",
+        "Analogue and Digital Signals",
+        "Sampling",
+        "Digital Regeneration"
+      ],
+      "status": "published",
+      "resource_type": "revision-notes",
+      "description": "Free 18-page GCSE Physics handout covering the electromagnetic spectrum, wave calculations, uses, hazards and communication, with 13 exercise sets and worked solutions.",
+      "details": "18 pages · 13 exercise sets · Worked solutions",
+      "format": "PDF",
+      "cover_image": "/images/gcse-physics-electromagnetic-spectrum.png",
+      "date_published": "2026-12-10",
+      "page": {
+        "title_tag": "GCSE Physics Electromagnetic Spectrum & Communication: Free PDF | Study with Dr",
+        "meta_description": "Free 18-page GCSE Physics handout covering the electromagnetic spectrum, wave calculations, uses, hazards and communication, with 13 exercise sets and worked solutions.",
+        "h1": "Electromagnetic Spectrum",
+        "subtitle": "GCSE Physics · 18-page PDF · 13 exercise sets · Five solution pages.",
+        "educational_level": "GCSE Physics",
+        "intro_heading": "Who this handout is for",
+        "intro": [
+          "For GCSE Physics students revising electromagnetic waves and their communication applications. Exam-board coverage varies; check the listed topics against your course.",
+          "Includes worked examples, 13 exercise sets, a 24-mark mixed-practice section and five pages of solutions and marking points."
+        ],
+        "covers_heading": "What the handout covers",
+        "covers": [
+          "Ordering the spectrum, visible colours, frequency and wavelength",
+          "Common properties, wave equation and unit conversions",
+          "Uses of radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays",
+          "Heating, cell damage and radiation hazards",
+          "Satellite links, wireless communication and diffraction around hills",
+          "Optical fibres and the conditions for total internal reflection",
+          "Analogue and binary digital signals, sampling, noise and regeneration"
+        ],
+        "scope_note": "Focused GCSE Physics revision and extension across the listed wave and communication topics. It is not a complete exam-board specification checklist. Marks are suggested teaching marks.",
+        "key_ideas": [
+          {
+            "heading": "Link frequency and wavelength",
+            "text": "All electromagnetic waves have the same speed in vacuum. A greater frequency means a shorter wavelength; use c = fλ with consistent units."
+          },
+          {
+            "heading": "Compare diffraction around the same obstacle",
+            "text": "A longer wavelength generally spreads more into the region behind a hill. Shorter wavelengths produce a stronger signal shadow in otherwise similar conditions."
+          },
+          {
+            "heading": "Distinguish the signal from the carrier",
+            "text": "Analogue and digital describe how information is represented. The same electromagnetic region can carry either form of encoded information."
+          }
+        ],
+        "tuition_heading": "Need support with GCSE Physics?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Physics tuition, with explanations and practice adapted to the student.",
+        "tuition_cta": "Enquire about tuition"
+      },
+      "url": "https://payhip.com/b/BXujg"
     }
   ]
 }

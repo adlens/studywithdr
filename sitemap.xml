@@ -223,6 +223,30 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/gcse-physics-sound-ultrasound</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/ial-p4-differential-equations</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/aqa-gcse-electrical-energy-transfers</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/gcse-physics-electromagnetic-spectrum</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- generated:resource-pages:end -->
   <url>
     <loc>https://studywithdr.co.uk/student-projects.html</loc>
