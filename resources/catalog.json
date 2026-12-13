@@ -2942,6 +2942,118 @@
         "tuition_cta": "Enquire about GCSE physics tuition"
       },
       "url": "https://payhip.com/b/xD1vw"
+    },
+    {
+      "slug": "year-9-sohcahtoa",
+      "status": "published",
+      "title": "SOHCAHTOA: Right-Angled Trigonometry",
+      "subject": "maths",
+      "level": "ks3",
+      "label": "Year 9 · KS3 Maths",
+      "resource_type": "worksheet",
+      "topics": [
+        "SOHCAHTOA",
+        "Right-Angled Trigonometry",
+        "Sine",
+        "Cosine",
+        "Tangent",
+        "Inverse Trigonometric Functions",
+        "Missing Sides and Angles"
+      ],
+      "description": "Free ten-page Year 9 Maths worksheet on right-angled trigonometry, with worked examples, diagram-led exercises and full worked solutions.",
+      "details": "10 pages · 8 exercise sets · Worked solutions",
+      "format": "PDF",
+      "url": "https://payhip.com/b/PyCSq",
+      "cover_image": "/images/year-9-sohcahtoa.png",
+      "date_published": "2026-12-13",
+      "page": {
+        "title_tag": "SOHCAHTOA for Year 9: Free Trigonometry Worksheet | Study with Dr",
+        "meta_description": "Practise right-angled trigonometry with this free Year 9 worksheet. Find missing lengths and angles using sine, cosine and tangent, with worked answers.",
+        "subtitle": "Year 9 Maths · 10 pages with worked examples, exercises and solutions",
+        "educational_level": "Year 9, Key Stage 3 mathematics",
+        "intro_heading": "Who this worksheet is for",
+        "intro": [
+          "Use this Year 9 worksheet to learn how to choose sine, cosine or tangent in a right-angled triangle. Start by labelling the sides relative to the marked angle, then set up an equation for a missing side or angle.",
+          "The student PDF includes eight exercise sets and two pages of worked solutions with classroom marking points."
+        ],
+        "covers": [
+          "Identifying the opposite, adjacent and hypotenuse",
+          "Choosing sine, cosine or tangent",
+          "Finding missing lengths and rearranging trig equations",
+          "Finding angles with inverse trig functions",
+          "Using degree mode and rounding answers as requested"
+        ],
+        "key_ideas": [
+          {
+            "heading": "Which side is adjacent?",
+            "text": "Find the hypotenuse first. The adjacent leg is the remaining side that touches the marked angle."
+          },
+          {
+            "heading": "When should I use an inverse trig function?",
+            "text": "When the angle is unknown and two sides are given, use the inverse of the ratio containing those two sides, with your calculator in degree mode."
+          }
+        ],
+        "tuition_heading": "Need help with Year 9 Maths?",
+        "tuition_text": "Dr. Xin offers online one-to-one maths tuition, including geometry and trigonometry.",
+        "tuition_cta": "Enquire about Year 9 maths tuition"
+      }
+    },
+    {
+      "slug": "gcse-circle-theorems",
+      "status": "published",
+      "title": "Circle Theorems: One-Page Summary",
+      "subject": "maths",
+      "level": "gcse",
+      "label": "GCSE Maths",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Circle Theorems",
+        "Angle at the Centre",
+        "Angles in the Same Segment",
+        "Angles in a Semicircle",
+        "Cyclic Quadrilaterals",
+        "Tangents",
+        "Alternate Segment Theorem",
+        "Chords",
+        "Geometrical Reasoning"
+      ],
+      "description": "Free one-page GCSE Maths reference sheet with nine diagrams, matching circle theorems and sample wording for a geometry answer.",
+      "details": "1 page · 9 diagrams · Geometry reasons",
+      "format": "PDF",
+      "url": "https://payhip.com/b/3nmkr",
+      "cover_image": "/images/gcse-circle-theorems.png",
+      "date_published": "2026-12-13",
+      "page": {
+        "title_tag": "GCSE Circle Theorems: Free One-Page Summary | Study with Dr",
+        "meta_description": "Free one-page GCSE Maths circle theorems summary with nine labelled diagrams, theorem statements and example wording for angle reasons.",
+        "subtitle": "GCSE Maths · 1-page reference sheet with 9 labelled diagrams",
+        "educational_level": "GCSE mathematics",
+        "intro_heading": "How to use this sheet",
+        "intro": [
+          "Use the diagrams to identify the relevant angle, chord or tangent and learn the wording for the corresponding reason. The sheet includes an example of writing a reason alongside a calculated angle.",
+          "The nine panels cover angle, tangent and chord properties, including how equal radii give an isosceles triangle."
+        ],
+        "covers": [
+          "Angle at the centre, angles in the same segment and angle in a semicircle",
+          "Opposite angles in a cyclic quadrilateral",
+          "Radius perpendicular to the tangent and equal tangents",
+          "The alternate segment theorem",
+          "Perpendicular to a chord and angles formed by equal radii"
+        ],
+        "key_ideas": [
+          {
+            "heading": "Which angles should I compare?",
+            "text": "Trace the two endpoints of the chord before comparing angles. Angles in the same segment are subtended by the same chord at points in the same segment."
+          },
+          {
+            "heading": "How do I give the reason for an angle?",
+            "text": "State the angle value, then name the property used, such as angles in the same segment or opposite angles of a cyclic quadrilateral."
+          }
+        ],
+        "tuition_heading": "Need help with GCSE geometry?",
+        "tuition_text": "Dr. Xin offers online one-to-one maths tuition, including circle theorems and geometrical proof.",
+        "tuition_cta": "Enquire about GCSE maths tuition"
+      }
     }
   ]
 }
