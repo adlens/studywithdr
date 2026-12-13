@@ -3054,6 +3054,69 @@
         "tuition_text": "Dr. Xin offers online one-to-one maths tuition, including circle theorems and geometrical proof.",
         "tuition_cta": "Enquire about GCSE maths tuition"
       }
+    },
+    {
+      "slug": "gcse-higher-algebra-revision-pack",
+      "status": "published",
+      "title": "GCSE Higher Algebra Revision Pack",
+      "subject": "maths",
+      "level": "gcse",
+      "label": "GCSE Maths · Higher",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Higher Algebra",
+        "Factorising",
+        "Difference of Two Squares",
+        "Quadratic Equations",
+        "Algebraic Fractions",
+        "Common Denominators",
+        "Excluded Values",
+        "Algebraic Proof",
+        "Divisibility",
+        "Counterexamples"
+      ],
+      "description": "A 35-page GCSE Higher Maths revision pack covering factorising, algebraic fractions and proof, with worked examples, mixed practice and worked solutions.",
+      "details": "35 pages · 4 chapters · Mixed review · Worked solutions",
+      "format": "PDF",
+      "price": "5.99",
+      "cta_label": "View on Payhip",
+      "cover_image": "/images/gcse-higher-algebra-revision-pack.png",
+      "date_published": "2026-12-13",
+      "page": {
+        "title_tag": "GCSE Higher Algebra Revision Pack | Study with Dr",
+        "meta_description": "Revise GCSE Higher algebra with a 35-page pack on factorising, algebraic fractions and proof. Includes worked examples, mixed practice and worked solutions.",
+        "subtitle": "GCSE Higher Maths · 35 pages with worked examples, mixed practice and solutions",
+        "educational_level": "GCSE Mathematics Higher tier",
+        "intro_heading": "Who this pack is for",
+        "intro": [
+          "Use this pack to revise GCSE Higher algebra in four chapters. Start with common factors, quadratics and the difference of two squares. Then use factorisation to simplify algebraic fractions before combining them and working with original restrictions.",
+          "The proof chapter covers parity, divisibility and counterexamples. Try the mixed review when you can choose a method without prompts, then use the solutions at the back to check your steps.",
+          "The Payhip listing is £5.99 before applicable tax. UK checkout is £7.19 including VAT. A three-page sample is available from the Payhip product page."
+        ],
+        "covers": [
+          "Taking out common factors and factorising quadratics",
+          "Solving quadratic equations by factorising",
+          "Simplifying, multiplying and dividing algebraic fractions",
+          "Using common denominators to add and subtract algebraic fractions",
+          "Finding excluded values from the original expression",
+          "Proving statements about integers and giving counterexamples"
+        ],
+        "key_ideas": [
+          {
+            "heading": "Why do excluded values remain after cancellation?",
+            "text": "Simplifying gives an equivalent expression only where the original expression is defined. A cancelled denominator factor still excludes any value that made it zero."
+          },
+          {
+            "heading": "How do I prove that an expression is always odd?",
+            "text": "Show that it equals twice an integer plus one. For example, n² + n + 1 is one more than the product of two consecutive integers, which is always even."
+          }
+        ],
+        "tuition_heading": "Need help with GCSE Higher Algebra?",
+        "tuition_text": "Dr. Xin offers online one-to-one GCSE maths tuition, including algebra, problem solving and exam practice.",
+        "tuition_cta": "Enquire about GCSE maths tuition"
+      },
+      "url": "https://payhip.com/b/8YcVa",
+      "checkout_price_label": "£7.19 incl. UK VAT"
     }
   ]
 }
