@@ -2706,6 +2706,62 @@
         "tuition_text": "Study with Dr offers personalised one-to-one online university mathematics and engineering mathematics tuition. Revision can follow your module topics and assessment dates.",
         "tuition_cta": "Enquire about university Maths tuition"
       }
+    },
+    {
+      "slug": "university-maths-power-series-starter-practice",
+      "status": "published",
+      "title": "Power Series Starter Practice",
+      "subject": "maths",
+      "level": "university",
+      "label": "University Maths · Differential Equations",
+      "resource_type": "targeted-practice",
+      "topics": [
+        "Power Series",
+        "Radius of Convergence",
+        "Ratio Test",
+        "Ordinary Points",
+        "Singular Points",
+        "Recurrence Relations",
+        "Taylor Series",
+        "Second-order ODEs",
+        "Differential Equations"
+      ],
+      "description": "Free, two-page university maths worksheet with three multi-part questions on convergence, ordinary points and coefficient matching, plus worked answers.",
+      "details": "2 pages · 3 multi-part questions · Worked answers",
+      "format": "PDF",
+      "url": "https://payhip.com/b/kNhCP",
+      "cover_image": "/images/university-maths-power-series-starter-practice.png",
+      "date_published": "2026-12-13",
+      "page": {
+        "title_tag": "Power Series Starter Practice: Free University Maths PDF | Study with Dr",
+        "meta_description": "Practise power-series convergence, ordinary points and coefficient matching with a free university maths worksheet and complete worked answers.",
+        "subtitle": "20-minute university maths practice · Three multi-part questions · Worked answers",
+        "educational_level": "Undergraduate mathematics",
+        "intro_heading": "Who this practice is for",
+        "intro": [
+          "Use this worksheet if you are learning to solve second-order ordinary differential equations with power series in a university mathematics or engineering mathematics course. Try the questions on page 1, then use page 2 to check your reasoning.",
+          "You will use the ratio test, identify ordinary and singular points, and match powers of x to derive a recurrence and find a Taylor polynomial."
+        ],
+        "covers": [
+          "Radius and interval of convergence, including endpoint checks",
+          "Ordinary and singular points in the standard form of a second-order ODE",
+          "Aligning powers, matching coefficients and using initial values"
+        ],
+        "key_ideas": [
+          {
+            "heading": "Why do the endpoints need a separate test?",
+            "text": "The ratio test can establish convergence inside the interval. At a point where the limiting ratio is one, test the resulting numerical series separately."
+          },
+          {
+            "heading": "What do the initial values determine?",
+            "text": "For a series about zero, y(0) gives a₀ and y′(0) gives a₁. The recurrence then connects these starting values to the later coefficients."
+          }
+        ],
+        "scope_note": "Prerequisites include Taylor series, the ratio test and standard form for a second-order linear differential equation.",
+        "tuition_heading": "Need help with differential equations?",
+        "tuition_text": "Dr. Xin offers online one-to-one university maths tuition, including series solutions and exam practice.",
+        "tuition_cta": "Enquire about university maths tuition"
+      }
     }
   ]
 }
