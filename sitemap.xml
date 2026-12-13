@@ -277,6 +277,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://studywithdr.co.uk/resources/university-maths-power-series-frobenius</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- generated:resource-pages:end -->
   <url>
     <loc>https://studywithdr.co.uk/student-projects.html</loc>

@@ -145,7 +145,7 @@ function resolve(item) {
     typeName,
     isFree,
     label,
-    priceLabel: [isFree ? 'Free' : '', row.format].filter(Boolean).join(' '),
+    priceLabel: isFree ? ['Free', row.format].filter(Boolean).join(' ') : [row.format, item.checkout_price_label || '£' + row.price].filter(Boolean).join(' · '),
     ctaLabel: item.cta_label || (isFree && row.format ? `Get the Free ${row.format}` : isFree ? 'Get it free' : 'View on Payhip'),
     dateModified: item.date_modified || item.date_published,
     image: item.cover_image || DEFAULT_IMAGE,
@@ -240,7 +240,7 @@ function renderResourcePage(r) {
         publisher: { '@id': ORG_ID },
         offers: {
           '@type': 'Offer',
-          price: r.isFree ? '0' : undefined,
+          price: r.isFree ? '0' : item.price,
           priceCurrency: 'GBP',
           url: item.url,
           availability: 'https://schema.org/InStock'
@@ -469,7 +469,7 @@ const resourcesLd = {
       '@type': 'CollectionPage',
       '@id': `${SITE}/resources/#webpage`,
       url: `${SITE}/resources/`,
-      name: 'Free Maths & Science Revision Resources',
+      name: 'Maths & Science Revision Resources',
       inLanguage: 'en-GB',
       publisher: { '@id': ORG_ID },
       breadcrumb: { '@id': `${SITE}/resources/#breadcrumb` },

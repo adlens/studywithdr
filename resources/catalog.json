@@ -2762,6 +2762,72 @@
         "tuition_text": "Dr. Xin offers online one-to-one university maths tuition, including series solutions and exam practice.",
         "tuition_cta": "Enquire about university maths tuition"
       }
+    },
+    {
+      "slug": "university-maths-power-series-frobenius",
+      "status": "published",
+      "title": "Power Series and the Frobenius Method",
+      "subject": "maths",
+      "level": "university",
+      "label": "University Maths · Differential Equations",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Power Series",
+        "Frobenius Method",
+        "Radius of Convergence",
+        "Ratio Test",
+        "Ordinary Points",
+        "Singular Points",
+        "Recurrence Relations",
+        "Taylor Series",
+        "Indicial Equation",
+        "Euler Equations",
+        "Bessel Equation",
+        "Second-order ODEs",
+        "Differential Equations"
+      ],
+      "description": "An 18-page university maths revision pack with worked examples, 17 exercise sets and full solutions, from Taylor series and coefficient matching to Frobenius and Bessel's equation.",
+      "details": "18 pages · 17 exercise sets · Full worked solutions",
+      "format": "PDF",
+      "price": "4.99",
+      "cta_label": "View on Payhip",
+      "cover_image": "/images/university-maths-power-series-frobenius.png",
+      "date_published": "2026-12-13",
+      "page": {
+        "title_tag": "Power Series and the Frobenius Method: University Maths Revision | Study with Dr",
+        "meta_description": "University maths revision pack for series solutions of second-order ODEs, with 17 exercises and worked solutions on Taylor series, Frobenius and Bessel equations.",
+        "subtitle": "Undergraduate mathematical methods · Worked examples, 17 exercise sets and full solutions",
+        "educational_level": "Undergraduate mathematics",
+        "intro_heading": "Who this pack is for",
+        "intro": [
+          "Use this guided pack to revise series solutions of second-order ordinary differential equations in university mathematics or engineering mathematics. Short examples introduce each method before you try the corresponding exercise.",
+          "Practise coefficient matching about zero and shifted centres, then choose a method for ordinary and singular points. The final mixed set asks you to choose the method and explain the steps before checking the worked solutions.",
+          "The Payhip listing is £4.99 before applicable tax. UK checkout is £5.99 including VAT."
+        ],
+        "covers": [
+          "Taylor coefficients, radius of convergence and endpoint tests",
+          "Ordinary points, shifted centres and even and odd solution chains",
+          "Regular and irregular singular points and Euler equations",
+          "Frobenius series, indicial roots and logarithmic companions",
+          "Bessel's equation of order zero and mixed method-selection practice"
+        ],
+        "key_ideas": [
+          {
+            "heading": "How does the expansion point affect the method?",
+            "text": "Taylor series work at an ordinary point. At a regular singular point, look for a Frobenius series with a leading power determined by the indicial equation."
+          },
+          {
+            "heading": "When can a logarithm enter the second solution?",
+            "text": "A repeated indicial root can give one power series and a second solution containing a logarithm. The order-zero Bessel equation illustrates how to obtain that second solution."
+          }
+        ],
+        "scope_note": "Prerequisites are Taylor polynomials, the ratio test and second-order linear ordinary differential equations.",
+        "tuition_heading": "Need help with series solutions?",
+        "tuition_text": "Dr. Xin offers online one-to-one university maths tuition for differential equations, mathematical methods and exam revision.",
+        "tuition_cta": "Enquire about university maths tuition"
+      },
+      "url": "https://payhip.com/b/zmevM",
+      "checkout_price_label": "£5.99 incl. UK VAT"
     }
   ]
 }
