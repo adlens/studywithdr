@@ -3117,6 +3117,72 @@
       },
       "url": "https://payhip.com/b/8YcVa",
       "checkout_price_label": "£7.19 incl. UK VAT"
+    },
+    {
+      "slug": "university-maths-matrices-linear-systems",
+      "status": "published",
+      "title": "Matrices & Linear Systems",
+      "subject": "maths",
+      "level": "university",
+      "label": "University Maths · Linear Algebra",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Matrices",
+        "Linear Algebra",
+        "Matrix Multiplication",
+        "Matrix Powers",
+        "Determinants",
+        "Cofactors",
+        "Adjugate",
+        "Inverse Matrices",
+        "Gaussian Elimination",
+        "Row Operations",
+        "Parameter Systems",
+        "Homogeneous Systems",
+        "Non-Trivial Solutions"
+      ],
+      "description": "A 29-page university linear algebra pack on matrices, determinants, inverses and linear systems, with worked examples, practice and full solutions.",
+      "details": "29 pages · Guided revision · Worked solutions",
+      "format": "PDF",
+      "price": "4.99",
+      "cta_label": "View on Payhip",
+      "cover_image": "/images/university-maths-matrices-linear-systems.png",
+      "date_published": "2026-12-13",
+      "page": {
+        "title_tag": "Matrices & Linear Systems Revision Pack | Study with Dr",
+        "meta_description": "Revise university linear algebra with a 29-page PDF on matrix operations, determinants, inverses and Gaussian elimination. Includes practice and worked solutions.",
+        "subtitle": "Introductory university linear algebra · 29-page PDF with worked examples and solutions",
+        "educational_level": "Introductory university linear algebra",
+        "intro_heading": "Who this pack is for",
+        "intro": [
+          "This pack is for university maths and engineering students studying introductory linear algebra. Work through 16 guided sections, from matrix dimensions and multiplication to Gaussian elimination and parameter-dependent systems.",
+          "Each section includes an exercise. Four extra practice questions focus on matrix products, inverses, determinants and adjugates. Worked solutions are grouped at the back. The free Matrices: Focused Practice worksheet covers some of the same methods.",
+          "The Payhip listing is £4.99 before applicable tax. UK checkout is £5.99 including VAT. A three-page preview is available on Payhip."
+        ],
+        "covers": [
+          "Matrix dimensions, transposes, products and combined expressions",
+          "2 × 2 and 3 × 3 determinants and inverse matrices",
+          "Minors, cofactors and the adjugate",
+          "Solving systems with inverse matrices, matrix powers and Gaussian elimination",
+          "Classifying unique, inconsistent and infinitely many solutions",
+          "Finding exceptional parameter values and non-trivial homogeneous solutions"
+        ],
+        "key_ideas": [
+          {
+            "heading": "How do I find an inverse using the adjugate?",
+            "text": "Compute the signed minors to form the cofactor matrix. Transpose it to find the adjugate, then divide by the determinant. This method requires a non-zero determinant."
+          },
+          {
+            "heading": "How do I classify a system when its determinant is zero?",
+            "text": "Reduce the augmented matrix. A row with zero coefficients and a non-zero right-hand side gives a contradiction. A consistent singular square system has a free variable and infinitely many solutions."
+          }
+        ],
+        "tuition_heading": "Need help with university linear algebra?",
+        "tuition_text": "Dr. Xin offers online one-to-one university maths tuition, including matrices, determinants and linear systems.",
+        "tuition_cta": "Enquire about university maths tuition"
+      },
+      "url": "https://payhip.com/b/LUq8E",
+      "checkout_price_label": "£5.99 incl. UK VAT"
     }
   ]
 }
