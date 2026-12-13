@@ -2828,6 +2828,120 @@
       },
       "url": "https://payhip.com/b/zmevM",
       "checkout_price_label": "£5.99 incl. UK VAT"
+    },
+    {
+      "slug": "gcse-higher-iteration-and-roots",
+      "status": "published",
+      "title": "Iteration and Roots",
+      "subject": "maths",
+      "level": "gcse",
+      "label": "GCSE Maths · Higher",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Iteration",
+        "Roots of Equations",
+        "Fixed Points",
+        "Convergence",
+        "Rounding Boundaries",
+        "Numerical Methods"
+      ],
+      "description": "Free seven-page GCSE Higher Maths handout on using iteration to approximate roots, with worked examples, practice and solutions.",
+      "details": "7 pages · 5 exercise sets · Worked solutions",
+      "format": "PDF",
+      "date_published": "2026-12-13",
+      "cover_image": "/images/gcse-higher-iteration-and-roots.png",
+      "page": {
+        "title_tag": "Iteration and Roots: GCSE Higher Maths | Free Revision PDF",
+        "meta_description": "Free GCSE Higher Maths revision notes on approximating roots by iteration. Includes worked examples, convergence checks, rounding boundaries and solutions.",
+        "subtitle": "GCSE Higher Maths · 7 pages with worked examples, practice and answers",
+        "educational_level": "GCSE Mathematics Higher tier",
+        "intro_heading": "Who this handout is for",
+        "intro": [
+          "Use this handout to practise GCSE Higher Maths questions that ask you to approximate a root by iteration. It takes you from rearranging an equation and choosing a starting value to using a calculator and justifying an answer to the requested accuracy.",
+          "Worked examples compare rules that converge and rules that move away from the root. Four short exercises and a mixed Higher question have worked answers and classroom marking points."
+        ],
+        "covers": [
+          "Roots and fixed points",
+          "Rearranging an equation into an iterative rule",
+          "Working with a recurrence on a calculator",
+          "Comparing converging and non-converging sequences",
+          "Checking the rounding interval for a root"
+        ],
+        "key_ideas": [
+          {
+            "heading": "When does a limit give a root?",
+            "text": "If the iteration converges and the rule is continuous at the limit, substituting the limit into the rule gives a fixed point. Then check that it satisfies the original equation."
+          },
+          {
+            "heading": "How can I check the requested accuracy?",
+            "text": "Let g(x) = 0 be the original equation. For a continuous g, opposite signs at the rounding boundaries show there is a root between them."
+          }
+        ],
+        "tuition_heading": "Need help with GCSE Higher Maths?",
+        "tuition_text": "Dr. Xin offers online one-to-one maths tuition, including algebra, graphs and exam practice.",
+        "tuition_cta": "Enquire about GCSE maths tuition"
+      },
+      "url": "https://payhip.com/b/2QXai"
+    },
+    {
+      "slug": "aqa-gcse-density-and-volume",
+      "status": "published",
+      "title": "Density and Volume",
+      "subject": "physics",
+      "level": "gcse",
+      "exam_board": "aqa",
+      "label": "AQA GCSE Combined Science · Physics",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Density",
+        "Volume",
+        "Mass",
+        "Particle Model",
+        "Required Practical",
+        "Water Displacement",
+        "Measuring Cylinders",
+        "Unit Conversions",
+        "Experimental Error"
+      ],
+      "description": "Free nine-page AQA GCSE Combined Science handout on calculating and measuring density, with worked examples, practical diagrams, exercises and solutions.",
+      "details": "9 pages · 7 exercise sets · Worked solutions",
+      "format": "PDF",
+      "date_published": "2026-12-13",
+      "cover_image": "/images/aqa-gcse-density-and-volume.png",
+      "page": {
+        "title_tag": "Density and Volume: AQA GCSE Combined Science | Free PDF",
+        "meta_description": "Free AQA GCSE Physics notes on density and the required practical, with worked examples for solids and liquids, unit conversions and worked answers.",
+        "subtitle": "AQA GCSE Combined Science Physics · 9 pages with practical methods, exercises and answers",
+        "educational_level": "AQA GCSE Combined Science: Trilogy",
+        "intro_heading": "Who this handout is for",
+        "intro": [
+          "Use this handout to revise density calculations and the AQA GCSE Combined Science density practical. It covers collecting measurements for regular and irregular solids and for liquids.",
+          "Diagrams show how to use a measuring cylinder, displacement can and balance. Practice questions cover units, reading a mass–volume graph and explaining how measurement errors affect the result."
+        ],
+        "covers": [
+          "Using density = mass ÷ volume and rearranging it",
+          "Converting between g/cm³ and kg/m³",
+          "Measuring densities of regular solids from their dimensions",
+          "Measuring irregular solids by water displacement",
+          "Measuring liquid density by subtracting container mass",
+          "Finding density from a mass–volume graph and explaining measurement errors"
+        ],
+        "key_ideas": [
+          {
+            "heading": "How do I find an irregular object's volume?",
+            "text": "Fully submerge it and measure the increase in water level as a volume, or collect and measure the water displaced from a displacement can."
+          },
+          {
+            "heading": "What does the gradient tell us?",
+            "text": "On a graph of mass against volume, with mass on the vertical axis, divide the change in mass by the change in volume to find the density."
+          }
+        ],
+        "scope_note": "This handout focuses on density calculations and the density practical within the particle model of matter.",
+        "tuition_heading": "Need help with GCSE Physics calculations or practicals?",
+        "tuition_text": "Dr. Xin offers online one-to-one science tuition, including measurement, units and practical exam questions.",
+        "tuition_cta": "Enquire about GCSE physics tuition"
+      },
+      "url": "https://payhip.com/b/xD1vw"
     }
   ]
 }
