@@ -2455,6 +2455,257 @@
         "tuition_cta": "Enquire about tuition"
       },
       "url": "https://payhip.com/b/BXujg"
+    },
+    {
+      "slug": "edexcel-further-maths-line-reflection-plane",
+      "title": "Reflection of a Line in a Plane: Worked Example",
+      "level": "a-level",
+      "label": "Edexcel A Level Further Maths",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Further Maths",
+        "Vectors",
+        "Reflection",
+        "Planes",
+        "Normal Vectors",
+        "Line-Plane Intersections",
+        "Perpendicular Projection"
+      ],
+      "description": "Free two-page worked example on reflecting a whole vector line in a plane, using a fixed intersection, a perpendicular foot and a reflected second point.",
+      "details": "2 pages · One fully worked example",
+      "url": "https://payhip.com/b/k8jgI",
+      "cover_image": "/images/edexcel-further-maths-line-reflection-plane.png",
+      "subject": "maths",
+      "status": "published",
+      "format": "PDF",
+      "date_published": "2026-12-13",
+      "exam_board": "edexcel",
+      "page": {
+        "title_tag": "Reflection of a Line in a Plane: Worked Example: Free PDF | Study with Dr",
+        "meta_description": "Free two-page worked example on reflecting a whole vector line in a plane, using a fixed intersection, a perpendicular foot and a reflected second point.",
+        "h1": "Reflection of a Line in a Plane: Worked Example",
+        "subtitle": "2 pages · One fully worked example.",
+        "educational_level": "A Level Further Mathematics",
+        "intro_heading": "Who this resource is for",
+        "intro": [
+          "This focused example supports Edexcel A Level Further Maths learners working with vector lines and planes in three dimensions.",
+          "Two pages explain one complete construction, from the line-plane intersection to the reflected line equation, with a labelled schematic and verification."
+        ],
+        "covers_heading": "What the resource covers",
+        "covers": [
+          "Find the fixed line-plane intersection",
+          "Choose a second point away from the mirror plane",
+          "Use the plane normal to find the perpendicular foot",
+          "Reflect the point with a′ = 2h − a",
+          "Join two image points and check the resulting whole line"
+        ],
+        "scope_note": "Assumes vector line equations, Cartesian plane equations and simultaneous equations. The method shown applies to a line meeting the plane once. This is one worked example, with no separate exercise set.",
+        "key_ideas": [
+          {
+            "heading": "Keep the intersection fixed",
+            "text": "A point on the mirror plane is unchanged by reflection. Together with one reflected point outside the plane, it determines the image line."
+          },
+          {
+            "heading": "Distinguish the normal from the image direction",
+            "text": "The normal gives the perpendicular projection path. The reflected line direction comes from the difference between its two image points."
+          }
+        ],
+        "tuition_heading": "Need support with Further Maths?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Maths and Further Maths tuition, following the topics and methods you are studying.",
+        "tuition_cta": "Enquire about Further Maths tuition"
+      }
+    },
+    {
+      "slug": "university-maths-calculus-mixed-practice",
+      "title": "Calculus: Mixed Practice and Worked Answers",
+      "level": "university",
+      "label": "University Maths · Foundations",
+      "resource_type": "targeted-practice",
+      "topics": [
+        "Calculus",
+        "Differentiation",
+        "Integration",
+        "Chain Rule",
+        "Product Rule",
+        "Quotient Rule",
+        "Substitution",
+        "Integration by Parts",
+        "Differential Equations",
+        "Integrating Factors"
+      ],
+      "description": "Free 19-page calculus practice PDF with 46 questions across eight sets, covering differentiation, integration and first-order differential equations, with worked answers.",
+      "details": "19 pages · 46 questions · Worked answers",
+      "url": "https://payhip.com/b/XvowD",
+      "cover_image": "/images/university-maths-calculus-mixed-practice.png",
+      "subject": "maths",
+      "status": "published",
+      "format": "PDF",
+      "date_published": "2026-12-13",
+      "page": {
+        "title_tag": "Calculus: Mixed Practice and Worked Answers: Free PDF | Study with Dr",
+        "meta_description": "Free 19-page calculus practice PDF with 46 questions across eight sets, covering differentiation, integration and first-order differential equations, with worked answers.",
+        "h1": "Calculus: Mixed Practice and Worked Answers",
+        "subtitle": "19 pages · 46 questions · Worked answers.",
+        "educational_level": "Introductory university mathematics",
+        "intro_heading": "Who this resource is for",
+        "intro": [
+          "This practice pack helps introductory university maths and engineering students consolidate core calculus techniques. It can also support learners bridging from A Level to university mathematics.",
+          "Eight question pages contain 46 questions, followed by eleven worked-answer pages. Work through selected sets or use the whole pack to identify topics needing revision."
+        ],
+        "covers_heading": "What the resource covers",
+        "covers": [
+          "Polynomial, power, trigonometric, exponential and logarithmic derivatives",
+          "Chain, product and quotient rules",
+          "Basic and definite integration",
+          "Substitution and integration by parts",
+          "Direct integration and separable differential equations",
+          "Integrating factors and initial-value problems"
+        ],
+        "scope_note": "Assumes prior teaching of the techniques being practised. Trigonometric calculus uses radians. Check domains and solution intervals; marks are suggested teaching guidance. This is a mixed practice pack, not a complete calculus course.",
+        "key_ideas": [
+          {
+            "heading": "Choose the method before calculating",
+            "text": "Simplify first where possible, then recognise a composition, product or quotient before selecting the differentiation rule or integration technique."
+          },
+          {
+            "heading": "Check the equation and initial condition",
+            "text": "Differentiate a proposed differential-equation solution, substitute it into the original equation, and verify the given starting value and permitted interval."
+          }
+        ],
+        "tuition_heading": "Need help with university mathematics?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online university mathematics and engineering mathematics tuition. Revision can follow your module topics and assessment dates.",
+        "tuition_cta": "Enquire about university Maths tuition"
+      }
+    },
+    {
+      "slug": "edexcel-further-maths-elastic-strings-springs",
+      "title": "Elastic Strings and Springs",
+      "level": "a-level",
+      "label": "Edexcel A Level Further Maths · FM1",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Further Maths",
+        "Further Mechanics 1",
+        "Elastic Strings",
+        "Springs",
+        "Hooke’s Law",
+        "Modulus of Elasticity",
+        "Equilibrium",
+        "Friction",
+        "Elastic Potential Energy",
+        "Energy Conservation",
+        "Slack Strings"
+      ],
+      "description": "Free 18-page Edexcel Further Mechanics 1 handout on elastic strings and springs: Hooke’s law, equilibrium, acceleration and energy, with 12 exercise sets and worked solutions.",
+      "details": "18 pages · 12 exercise sets · Worked solutions",
+      "url": "https://payhip.com/b/Z7QeF",
+      "cover_image": "/images/edexcel-further-maths-elastic-strings-springs.png",
+      "subject": "maths",
+      "status": "published",
+      "format": "PDF",
+      "date_published": "2026-12-13",
+      "exam_board": "edexcel",
+      "paper": "Further Mechanics 1",
+      "page": {
+        "title_tag": "Elastic Strings and Springs: Free PDF | Study with Dr",
+        "meta_description": "Free 18-page Edexcel Further Mechanics 1 handout on elastic strings and springs: Hooke’s law, equilibrium, acceleration and energy, with 12 exercise sets and worked solutions.",
+        "h1": "Elastic Strings and Springs",
+        "subtitle": "18 pages · 12 exercise sets · Worked solutions.",
+        "educational_level": "A Level Further Mathematics",
+        "intro_heading": "Who this resource is for",
+        "intro": [
+          "These notes support Edexcel A Level Further Maths students studying elastic strings, springs and elastic energy in Further Mechanics 1.",
+          "Twelve teaching and practice sections are followed by six pages of worked solutions and suggested marking points. Examples connect force diagrams, signed deformation, geometry and energy."
+        ],
+        "covers_heading": "What the resource covers",
+        "covers": [
+          "Natural length, extension, compression and Hooke’s law",
+          "Vertical, smooth-slope and limiting rough-slope equilibrium",
+          "Instantaneous acceleration and force directions",
+          "Elastic potential energy and the work-energy principle",
+          "Turning points, maximum speed and slack-string stages",
+          "Energy losses through friction",
+          "Particles between two springs and symmetric angled strings",
+          "Mixed model-selection practice"
+        ],
+        "scope_note": "Assumes Newton’s laws, resolving forces, friction and conservation of energy. Use g = 9.8 m s⁻² unless stated otherwise. This covers elasticity topics rather than the full FM1 paper; suggested marks are teaching guidance.",
+        "key_ideas": [
+          {
+            "heading": "Check the physical model",
+            "text": "A stretched string pulls, but a slack string has zero tension. An ideal spring can also push when compressed; use signed deformation consistently."
+          },
+          {
+            "heading": "Split a slack-string motion into stages",
+            "text": "Use elastic energy while the string is taut. Once it becomes slack, tension and elastic energy vanish and the mass follows the forces acting in that stage."
+          }
+        ],
+        "tuition_heading": "Need support with Further Maths?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online Maths and Further Maths tuition, following the topics and methods you are studying.",
+        "tuition_cta": "Enquire about Further Maths tuition"
+      }
+    },
+    {
+      "slug": "university-maths-eigenvalues-eigenvectors-coupled-odes",
+      "title": "Eigenvalues, Eigenvectors and Coupled ODEs",
+      "level": "university",
+      "label": "University Maths · Linear Algebra",
+      "resource_type": "revision-notes",
+      "topics": [
+        "Linear Algebra",
+        "Eigenvalues",
+        "Eigenvectors",
+        "Characteristic Equations",
+        "Diagonalisation",
+        "Modal Matrices",
+        "Coupled Differential Equations",
+        "Initial-Value Problems",
+        "Engineering Mathematics"
+      ],
+      "description": "Free 15-page university linear algebra handout on eigenvalues, eigenvectors, diagonalisation and coupled first-order ODEs, with ten exercise sets and worked answers.",
+      "details": "15 pages · 10 exercise sets · Worked answers",
+      "url": "https://payhip.com/b/4md0V",
+      "cover_image": "/images/university-maths-eigenvalues-eigenvectors-coupled-odes.png",
+      "subject": "maths",
+      "status": "published",
+      "format": "PDF",
+      "date_published": "2026-12-13",
+      "page": {
+        "title_tag": "Eigenvalues, Eigenvectors and Coupled ODEs: Free PDF | Study with Dr",
+        "meta_description": "Free 15-page university linear algebra handout on eigenvalues, eigenvectors, diagonalisation and coupled first-order ODEs, with ten exercise sets and worked answers.",
+        "h1": "Eigenvalues, Eigenvectors and Coupled ODEs",
+        "subtitle": "15 pages · 10 exercise sets · Worked answers.",
+        "educational_level": "Introductory university mathematics",
+        "intro_heading": "Who this resource is for",
+        "intro": [
+          "This guided handout helps introductory university mathematics and engineering students connect matrix eigenpairs with systems of differential equations.",
+          "Ten teaching sections move from checking an eigenvector to diagonalising 2 × 2 and 3 × 3 matrices and solving constant-coefficient coupled systems. Five answer pages explain all ten exercise sets."
+        ],
+        "covers_heading": "What the resource covers",
+        "covers": [
+          "Meaning and verification of a non-zero eigenvector",
+          "Characteristic determinants for 2 × 2 and 3 × 3 matrices",
+          "Corresponding eigenvectors and eigenspaces",
+          "Modal matrices and matching eigenvalue order",
+          "Diagonalisation through AP = PD",
+          "Changing variables to decouple X′ = AX",
+          "Two-variable initial-value problems",
+          "Three-variable systems and zero-eigenvalue modes"
+        ],
+        "scope_note": "Assumes matrix multiplication, determinants, linear systems and basic exponential differential equations. Examples use matrices with enough independent real eigenvectors; defective matrices and complex-eigenvalue systems are outside this handout.",
+        "key_ideas": [
+          {
+            "heading": "Keep eigenvectors and eigenvalues paired",
+            "text": "Column i of the modal matrix must correspond to diagonal entry i of D. Verify AP = PD and check that P is invertible."
+          },
+          {
+            "heading": "Transform back after solving the independent equations",
+            "text": "For X = PY and a constant invertible P, the system becomes Y′ = DY. Solve the scalar modes, then use X = PY and apply every initial condition."
+          }
+        ],
+        "tuition_heading": "Need help with university mathematics?",
+        "tuition_text": "Study with Dr offers personalised one-to-one online university mathematics and engineering mathematics tuition. Revision can follow your module topics and assessment dates.",
+        "tuition_cta": "Enquire about university Maths tuition"
+      }
     }
   ]
 }
